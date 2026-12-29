@@ -14,8 +14,10 @@
 -  
   
 **Usability**:  
--  The system will be interactive and understandable, especially for students who may not have general knowledge on elections. Instructions, questions, and choices will be clearly presented so that players can easily navigate the simulation. Election information and results will also be organized and readable, allowing users to understand how their decisions influence the campaign.
+-  The system will be interactive and understandable, especially for students who may not have prior general knowledge on elections. Instructions, questions, and choices will be clearly presented so that players can easily navigate the simulation.
+-  Election information and results will also be organized and readable for the player, allowing users to understand how their decisions actually influence the electoral campaign.
   
 **Validation Requirements**:  
--  
+-  Players may type any available command into the console and get a proper response. However, if the command is unavailable or invalid, it has to display an error and no produce any other proper result.
+-  Players cannot access specific data variables since it essentially ruins the game's plot of not being able to fully predict the results. Examples are likeness towards a candidate and official poll results (i.e. if a player asks about the polls, it only gets numbers that is not guaranteed to be perfectly one-to-one with the vote count for official polls).
   

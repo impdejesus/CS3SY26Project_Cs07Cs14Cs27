@@ -14,7 +14,7 @@
 -  
   
 **Usability**:  
--  The system will be interactive and understandable, especially for people who may not have general knowledge on elections. Instructions, questions, and choices will be clearly presented so that players can easily navigate the simulation. Election information and results will also be organized and readable, allowing users to understand how their decisions influence the campaign.
+-  The system will be interactive and understandable, especially for students who may not have general knowledge on elections. Instructions, questions, and choices will be clearly presented so that players can easily navigate the simulation. Election information and results will also be organized and readable, allowing users to understand how their decisions influence the campaign.
   
 **Validation Requirements**:  
 -  

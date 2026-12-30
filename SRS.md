@@ -8,8 +8,11 @@
 - The project will focus on letting players participate in an election as a candidate and experiencing events that may affect their campaign. The simulation will include election settings, other candidates, political parties, regions, registered voters, campaign events, and number of days remaining before the official polls. Players will be able to make decisions through interactive questions and choices. The project will be limited to a simplified representation of elections and will not cover every aspect of the actual Philippine electoral process.
   
 **User Stories**:  
--  
-  
+- As a game manager, I would want to be able to adjust parameter values regarding the election to serve a more unique and relatable gameplay for the players.
+- As a game manager,
+- As a player,
+- As a player,
+
 **Functionality**:  
 -  
   
